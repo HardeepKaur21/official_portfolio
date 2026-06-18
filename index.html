@@ -1,0 +1,758 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hardeep Kaur Gill</title>
+    <link rel="stylesheet" href="hero-style.css" class="stylesheet" />
+    <link rel="stylesheet" href="style.css" class="stylesheet" />
+
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- NAV BAR ---------------------------------------------------- -->
+    <header class="site-header">
+      <div class="nav-left">
+        <a href="#" class="logo">
+          <span class="logo-text">Hardeep<span class="logo-mark"></span></span>
+        </a>
+
+        <nav class="nav-links">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#writing">Writing</a>
+          <a href="#experience">Experience</a>
+        </nav>
+      </div>
+
+      <div class="nav-socials">
+        <a href="https://github.com/HardeepKaur21" target="_blank">
+          <i class="fa-brands fa-github"></i>
+        </a>
+
+        <a
+          href="https://www.linkedin.com/in/hardeep-kaur-gill-3944081a1/"
+          target="_blank"
+        >
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+
+        <a href="https://medium.com/@gillhardeepkaur2000" target="_blank">
+          <i class="fa-brands fa-medium"></i>
+        </a>
+      </div>
+
+      <button
+        class="hamburger"
+        id="hamburger-btn"
+        type="button"
+        aria-label="Open menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="mobile-menu" id="mobile-menu">
+        <nav class="mobile-nav-links">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#writing">Writing</a>
+          <a href="#experience">Experience</a>
+        </nav>
+
+        <div class="mobile-socials">
+          <a href="https://github.com/HardeepKaur21" target="_blank">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/hardeep-kaur-gill-3944081a1/"
+            target="_blank"
+          >
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+          <a href="https://medium.com/@gillhardeepkaur2000" target="_blank">
+            <i class="fa-brands fa-medium"></i>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO ---------------------------------------------------------- -->
+    <section class="hero">
+      <canvas id="star-map"></canvas>
+
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <p class="hero-intro">Hi there! I'm</p>
+
+        <h1>Hardeep Kaur Gill</h1>
+
+        <p class="hero-tagline">
+          Physics Graduate <span>→</span> Software Developer
+        </p>
+
+        <button class="say-hi-btn" id="copy-email-btn" type="button">
+          <img class="email-icon" src="assets/email.svg" alt="" />
+          <span id="copy-email-text">Say hi!</span>
+        </button>
+
+        <div class="drag-hint" id="drag-hint">
+          <span>> drag_to_explore</span>
+          <div class="drag-icon">✢</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT ME ----------------------------------------------------- -->
+    <section class="about-section" id="about">
+      <h2 class="section-title">
+        <span id="typed-about-title"></span>
+      </h2>
+
+      <div class="about-dashboard">
+        <aside class="profile-card">
+          <img src="assets/me.jpg" alt="Hardeep Kaur Gill" />
+
+          <div class="profile-info">
+            <h3>Hi, It's Hardeep!</h3>
+          </div>
+        </aside>
+
+        <div class="about-panel">
+          <nav class="about-tabs">
+            <button class="about-tab active" data-tab="who">who_am_i</button>
+            <button class="about-tab" data-tab="focus">current_focus</button>
+            <button class="about-tab" data-tab="tech">technologies</button>
+          </nav>
+
+          <div class="about-tab-content active" id="who">
+            <span class="prompt">&gt; who_am_i</span>
+            <p class="reveal-item">
+              Hi! I'm <span>Hardeep Kaur Gill</span>. I moved to Ireland 6 years
+              ago from Greece to study astrophysics. That is when my interest in
+              computing developed and I have been coding ever since.
+            </p>
+            <br />
+            <p class="reveal-item">
+              My studies taught me how to break down complex problems in smaller
+              manageable bits, a mindset I now apply to software development as
+              well.
+            </p>
+            <br />
+            <p class="reveal-item">
+              I enjoy building things and solving problems, from web
+              applications and cloud technologies to software design and project
+              planning.
+            </p>
+          </div>
+
+          <div class="about-tab-content" id="focus">
+            <span class="prompt">&gt; current_focus</span>
+            <p class="reveal-item">
+              I am currently building an AI-powered language learning platform
+              through H&S Studio. Also, I am passionate and learning about cloud
+              and DevOps technologies.
+            </p>
+            <br />
+            <p class="reveal-item">
+              In the long term, I hope to combine my technical background with
+              leadership skills and move into <span>project management</span>.
+            </p>
+            <br />
+            <p class="reveal-item">
+              For the most up-to-date view of what I'm currently building and
+              learning, check out my
+              <a
+                href="https://github.com/HardeepKaur21"
+                target="_blank"
+                class="inline-link"
+              >
+                GitHub</a
+              >!
+            </p>
+          </div>
+
+          <div class="about-tab-content" id="tech">
+            <span class="prompt">&gt; technologies</span>
+
+            <div class="reveal-item tech-grid">
+              <span>JavaScript</span>
+              <span>React</span>
+              <span>HTML & CSS</span>
+              <span>Python</span>
+              <span>Java</span>
+              <span>Supabase</span>
+              <span>MongoDB Atlas</span>
+              <span>SQL</span>
+              <span>Node.js and Express</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -------------------------------------------------------- -->
+    <section class="projects-section" id="projects">
+      <h2 class="section-title">&gt; ls projects</h2>
+
+      <div class="projects-carousel-wrapper">
+        <button class="carousel-btn left" id="project-left" type="button">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <div class="projects-carousel" id="projects-carousel">
+          <article class="project-card">
+            <img src="assets/assignment4.png" alt="Assignment 4 screenshot" />
+
+            <div class="project-info">
+              <h3>MySQL Web App</h3>
+              <p>
+                My university web development project using MySQL to practise
+                server-side scripting, database queries, and generating/serving
+                page content.
+              </p>
+
+              <div class="project-tech">
+                <span class="tag">MySQL</span>
+                <span class="tag">Node.js</span>
+              </div>
+
+              <div class="project-links">
+                <a
+                  href="https://github.com/HardeepKaur21/user-database-crud"
+                  target="_blank"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="assets/apidashboard.png" alt="API Dashboard screenshot" />
+
+            <div class="project-info">
+              <h3>API Dashboard</h3>
+              <p>
+                A responsive dashboard integrating multiple public APIs using
+                JavaScript and asynchronous programming.
+              </p>
+
+              <div class="project-tech">
+                <span class="tag">JavaScript</span>
+                <span class="tag">APIs</span>
+                <span class="tag">CSS Grid</span>
+              </div>
+
+              <div class="project-links">
+                <a href="#" class="coming-soon-link" target="_blank">GitHub</a>
+                <a href="#" class="coming-soon-link" target="_blank"
+                  >Live Demo</a
+                >
+              </div>
+
+              <p class="coming-soon-message">
+                Repository and demo coming soon!
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="assets/assignment6.png" alt="Assignment 6 screenshot" />
+
+            <div class="project-info">
+              <h3>Mobile Store REST API</h3>
+              <p>
+                A REST API built with Node.js, Express, and MongoDB for managing
+                customers, items, and orders in a small mobile store system.
+              </p>
+
+              <div class="project-tech">
+                <span class="tag">Node.js</span>
+                <span class="tag">Express</span>
+                <span class="tag">MongoDB</span>
+              </div>
+
+              <div class="project-links">
+                <a
+                  href="https://github.com/HardeepKaur21/mobile-store-rest-api"
+                  target="_blank"
+                  >GitHub</a
+                >
+              </div>
+
+              <p class="coming-soon-message">Repository coming soon!</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="assets/taskmanager.webp" alt="Task Manager screenshot" />
+
+            <div class="project-info">
+              <h3>Task Manager</h3>
+              <p>
+                A productivity application rebuilt many times to explore better
+                frontend structure, UI design, and maintainability.
+              </p>
+
+              <div class="project-tech">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+              </div>
+
+              <div class="project-links">
+                <a href="#" class="coming-soon-link" target="_blank">GitHub</a>
+                <a href="#" class="coming-soon-link" target="_blank"
+                  >Live Demo</a
+                >
+                <a
+                  href="https://medium.com/@gillhardeepkaur2000/i-built-a-fully-featured-task-manager-in-vanilla-javascript-da62a1648968"
+                  target="_blank"
+                  >Article</a
+                >
+              </div>
+
+              <p class="coming-soon-message">
+                Repository and demo coming soon!
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="assets/simonsays.png" alt="API Dashboard screenshot" />
+
+            <div class="project-info">
+              <h3>Simon Says Game</h3>
+              <p>
+                The classical game with highscore and increased difficulty over
+                time. This time, the focus was on async.
+              </p>
+
+              <div class="project-tech">
+                <span class="tag">JavaScript Async</span>
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+              </div>
+
+              <div class="project-links">
+                <a
+                  href="https://github.com/HardeepKaur21/simon-says-async"
+                  target="_blank"
+                  >GitHub</a
+                >
+                <a
+                  href="https://simun-says-async-hardeep.netlify.app/"
+                  target="_blank"
+                  >Live Demo</a
+                >
+                <a
+                  href="https://medium.com/@gillhardeepkaur2000/everything-i-learned-about-asynchronous-javascript-by-building-a-tiny-game-f3a656e62f0b"
+                  target="_blank"
+                  >Article</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="assets/sha256.png" />
+
+            <div class="project-info">
+              <h3>SHA 256 Implementation</h3>
+              <p>
+                A Java implementation of SHA-256 that generates sentences and
+                their hashes to find the two sentences whose hash values are the
+                most similar.
+              </p>
+
+              <div class="project-tech">
+                <span class="tag">Java</span>
+                <span class="tag">Cryptography</span>
+                <span class="tag">Algorithms</span>
+              </div>
+
+              <div class="project-links">
+                <a
+                  href="https://github.com/HardeepKaur21/sha256-implementation"
+                  target="_blank"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img
+              src="assets/compphysics.png"
+              alt="Physics project screenshot"
+            />
+
+            <div class="project-info">
+              <h3>Computational Physics</h3>
+              <p>
+                Python simulations and numerical methods developed during my
+                Computational Physics studies.
+              </p>
+
+              <div class="project-tech">
+                <span class="tag">Python</span>
+                <span class="tag">Physics</span>
+              </div>
+
+              <div class="project-links">
+                <a
+                  href="https://github.com/HardeepKaur21/computational-physics"
+                  target="_blank"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <button class="carousel-btn right" id="project-right" type="button">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+      <div class="projects-footer">
+        <a
+          href="https://github.com/HardeepKaur21?tab=repositories"
+          target="_blank"
+          class="view-all-projects-btn"
+        >
+          View All Projects →
+        </a>
+      </div>
+    </section>
+
+    <!-- WRITING -------------------------------------------------------- -->
+    <section class="writing-section" id="writing">
+      <h2 class="section-title">&gt; cat writing.md</h2>
+      <p class="writing-intro">
+        This is a small selection of my most in-depth and conceptual articles.
+      </p>
+      <div class="writing-list">
+        <article class="writing-card">
+          <img src="assets/article1.png" />
+
+          <div class="writing-info">
+            <h3>
+              The 5 API Communication Styles Every Developer Eventually Meets
+            </h3>
+
+            <p>A guide for choosing the right approach based on the problem.</p>
+
+            <div class="writing-tags">
+              <span class="tag">APIs</span>
+              <span class="tag">Communication</span>
+              <span class="tag">Backend</span>
+            </div>
+
+            <a
+              href="https://medium.com/p/99d0220f7748"
+              target="_blank"
+              class="writing-link"
+              >Read on Medium</a
+            >
+          </div>
+        </article>
+
+        <article class="writing-card">
+          <img src="assets/article2.png" alt="Article preview image" />
+
+          <div class="writing-info">
+            <h3>
+              Build Your First Express Server and Actually Understand What's
+              Happening
+            </h3>
+
+            <p>Routes, middleware, databases explained in plain English</p>
+
+            <div class="writing-tags">
+              <span class="tag">Express</span>
+              <span class="tag">Backend</span>
+              <span class="tag">JS</span>
+            </div>
+
+            <a
+              href="https://medium.com/p/28617a9ec7bc"
+              target="_blank"
+              class="writing-link"
+              >Read on Medium</a
+            >
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE ------------------------------------------------------- -->
+    <section class="experience-section" id="experience">
+      <h2 class="section-title">&gt; experience</h2>
+
+      <div class="experience-panel">
+        <nav class="experience-tabs">
+          <button class="experience-tab active" data-tab="cofounder_hss">
+            cofounder_hss
+          </button>
+          <button class="experience-tab" data-tab="olus_tutor">
+            olus_tutor
+          </button>
+          <button class="experience-tab" data-tab="phys_lab_demonstrator">
+            phys_lab_demonstrator
+          </button>
+
+          <button class="experience-tab" data-tab="cs_lab_demonstrator">
+            cs_lab_demonstrator
+          </button>
+          <button class="experience-tab" data-tab="summer_camp_demonstrator">
+            sc_demonstrator
+          </button>
+          <button class="experience-tab" data-tab="csc_tutor">csc_tutor</button>
+          <button class="experience-tab" data-tab="ablo_enactus">
+            ablo_enactus
+          </button>
+        </nav>
+
+        <div class="experience-content">
+          <div class="experience-tab-content active" id="cofounder_hss">
+            <h3>Cofounder of H&S Studio</h3>
+            <p class="experience-date">Self-employed | June 2026</p>
+
+            <ul>
+              <li class="reveal-item">
+                Co-founded H&S Studio alongside <span>Simun Cakic</span>,
+                Software Developer at FRS, with the goal of creating useful
+                software that solve real-world problems.
+              </li>
+              <li class="reveal-item">
+                Leading the development of the studio's first product, an
+                <span>AI-powered language learning platform</span> designed to
+                help users improve their English, Croatian, or Greek through
+                chat-based practice.
+              </li>
+              <li class="reveal-item">
+                Established the project management workflow using
+                <span>Notion</span> to organise tasks between me and Simun and
+                projects using <span>Kanban boards</span> and
+                <span>relational databases</span>.
+              </li>
+              <li class="reveal-item">
+                Currently creating wireframes and interface prototypes to
+                validate ideas before development begins.
+              </li>
+            </ul>
+          </div>
+
+          <div class="experience-tab-content" id="olus_tutor">
+            <h3>Senior Computer Science Tutor</h3>
+            <p class="experience-date">Olus Education | Dec 2021 - Present</p>
+
+            <ul>
+              <li class="reveal-item">
+                Managed and supported teams of 3-4 tutors, offering guidance
+                (before, during, and after classes), resolving queries, and
+                conducting quality reviews to ensure high teaching standards.
+              </li>
+              <li class="reveal-item">
+                Deliver tailored CS lessons to groups of 4-7 students aged 9-18,
+                adapting teaching methods and content to match individual
+                learning needs and abilities.
+              </li>
+              <li class="reveal-item">
+                Support students with <span>Processing OOP (Java)</span>,
+                <span>Java and VSCode</span>, <span>Web Dev</span>,
+                <span>Scratch</span>,
+                <span>Python and Game Dev with Godot</span>.
+              </li>
+              <li class="reveal-item">
+                Created lesson material and notes for students to complete in
+                class with tutor help.
+              </li>
+            </ul>
+          </div>
+
+          <div class="experience-tab-content" id="phys_lab_demonstrator">
+            <h3>Experimental Physics Lab Demonstrator</h3>
+            <p class="experience-date">
+              Maynooth University | Sep 2023 - May 2024
+            </p>
+
+            <ul>
+              <li class="reveal-item">
+                Supported first-year physics students during lab sessions.
+              </li>
+              <li class="reveal-item">
+                Guided students through laboratory experiments, ensuring safe
+                working practices, effective time management, and a strong
+                understanding of experimental theory, methodology, and error
+                analysis for structured scientific reporting.
+              </li>
+              <li class="reveal-item">
+                Graded those scientific reports and provided feedback on their
+                experimental analysis.
+              </li>
+              <li class="reveal-item">
+                My experiments were: Archimedes' Principle and Melde's
+                Experiment.
+              </li>
+            </ul>
+          </div>
+
+          <div class="experience-tab-content" id="cs_lab_demonstrator">
+            <h3>Computer Science Lab Demonstrator</h3>
+            <p class="experience-date">
+              Maynooth University | Sep 2022 - May 2023
+            </p>
+
+            <ul>
+              <li class="reveal-item">
+                Guided first-year computer science students through
+                <span>Java</span> programming, <span>Processing</span> projects,
+                and <span>Prolog</span> exercises, helping them strengthen their
+                programming knowledge and logical thinking skills in a busy
+                classroom enviroment.
+              </li>
+              <li class="reveal-item">
+                Collaborated with a team of demonstrators to supervise and
+                support 60-80 students during these practical lab sessions.
+              </li>
+            </ul>
+          </div>
+
+          <div class="experience-tab-content" id="summer_camp_demonstrator">
+            <h3>Summer Camp Demonstrator</h3>
+            <p class="experience-date">
+              Maynooth University Summer Camp | June 2022 & June 2023
+            </p>
+
+            <ul>
+              <li class="reveal-item">
+                Worked with a team of 5-6 demonstrators to make sure a group of
+                100-120 students followed along with the material and tasks
+                being presented.
+              </li>
+              <li class="reveal-item">
+                Troobleshot any hardware or software issues to minimise
+                disruptions and maintain a positive learning experience.
+              </li>
+              <li class="reveal-item">
+                Planned and presented 4 topics of my own: Turing Tumble, Intro
+                to <span>Java</span>, and <span>UX/UI Design</span>, and
+                Interactive storytelling with Twine.
+              </li>
+              <li class="reveal-item">
+                Other topics covered in the camp when I was present as a
+                demonstrator were microbit, arduino, finch robot, Godot,
+                Blender, Cryptography and more!
+              </li>
+            </ul>
+          </div>
+
+          <div class="experience-tab-content" id="csc_tutor">
+            <h3>Computer Science Center Tutor</h3>
+            <p class="experience-date">
+              Maynooth University | Sep 2021 - May 2023
+            </p>
+
+            <ul>
+              <li class="reveal-item">
+                Volunteered at the Computer Science Center as a CS Tutor.
+              </li>
+              <li class="reveal-item">
+                Would help student in years below mine understand their homework
+                and help them come up with their own solution to problems they
+                were stuck on.
+              </li>
+              <li class="reveal-item">
+                Topics were mostly on
+                <span>Data Structures / Algorithms</span> and
+                <span>Intro to Java</span>.
+              </li>
+            </ul>
+          </div>
+
+          <div class="experience-tab-content" id="ablo_enactus">
+            <h3>ABLO & Chairperson - Enactus</h3>
+            <p class="experience-date">
+              Maynooth University Enactus Society | Nov 2020 - May 2023
+            </p>
+
+            <ul>
+              <li class="reveal-item">
+                Led and coordinated society activities, supporting members in
+                the development of socially and environmentally sustainable
+                startup projects.
+              </li>
+              <li class="reveal-item">
+                Some of the activities were AGMs, an international trip to
+                Puerto Rico for the Enactus World Cup, and Kahoot nights during
+                COVID.
+              </li>
+              <li class="reveal-item">
+                Managed communication between the business advisory board and
+                project leaders during ABLO meetings.
+              </li>
+              <li class="reveal-item">
+                Recorded minutes during ABLO meetings, which documented feedback
+                from the Business Advisory Board, and ensured action items were
+                followed up by project leaders before future meetings.
+              </li>
+              <li class="reveal-item">
+                Helped develop initiatives including
+                <span>Garbage Patch Dolls</span>, <span>Eco Elections</span>,
+                and <span>FoodEase</span>.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-content">
+        <h2>&gt; exit</h2>
+
+        <p>
+          Thanks for stopping by.<br />
+          Connect with me!
+        </p>
+
+        <div class="footer-links">
+          <a href="mailto:your@email.com">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/hardeep-kaur-gill-3944081a1/"
+            target="_blank"
+          >
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+
+          <a href="https://github.com/HardeepKaur21" target="_blank">
+            <i class="fa-brands fa-github"></i>
+          </a>
+
+          <a href="https://medium.com/@gillhardeepkaur2000" target="_blank">
+            <i class="fa-brands fa-medium"></i>
+          </a>
+        </div>
+
+        <p class="footer-copyright">© 2026 Hardeep Kaur Gill</p>
+      </div>
+    </footer>
+
+    <script src="hero-script.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
